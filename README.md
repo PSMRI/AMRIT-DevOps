@@ -2,7 +2,7 @@
 
 [![DeepWiki](https://img.shields.io/badge/DeepWiki-PSMRI%2FAMRIT--DevOps-blue.svg)](https://deepwiki.com/PSMRI/AMRIT-DevOps)
 
-Setup and deployment tooling for **AMRIT** (Accessible Medical Records via Integrated Technology) — an open-source healthcare platform. For what AMRIT is, the service map, and system architecture, see the [official docs](https://piramal-swasthya.gitbook.io/amrit/) and in particular the [system architecture overview](https://piramal-swasthya.gitbook.io/amrit/architecture/system-architecture-overview).
+Setup and deployment tooling for **AMRIT** (Accessible Medical Records via Integrated Technologies) — an open-source healthcare platform. For what AMRIT is, the service map, and system architecture, see the [official docs](https://piramal-swasthya.gitbook.io/amrit/) and in particular the [system architecture overview](https://piramal-swasthya.gitbook.io/amrit/architecture/system-architecture-overview).
 
 ## Pick your path
 
